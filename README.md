@@ -1,9 +1,18 @@
 ## Hi, I'm Winfred 👋
 
-I have a background in clinical medicine and I’m transitioning into healthcare technology.
+### Who I am
+I have a background in clinical medicine and I’m transitioning into healthcare technology. I’m interested in improving patient care by combining clinical experience with digital health and data-driven solutions.
 
-My work focuses on building and exploring digital health and AI-driven solutions that improve patient care, especially in areas like HIV, chronic disease, and mental health.
+### What I’m currently working on
+- Building projects focused on digital health and AI in healthcare  
+- Developing skills in data analysis and health tech  
+ 
+### Tools & Technologies
+- Python  
+- Data analysis tools (e.g. Excel, SQL, basic data workflows)  
+- Git & GitHub  
+- Digital health and AI tools 
 
-I’m currently developing skills in data and working on projects that connect real clinical experience with practical tech solutions.
-
-I’m interested in opportunities and collaborations in digital health and healthcare-focused tech.
+### How to reach me
+- LinkedIn: [www.linkedin.com/in/winfred-githimbo-digitalhealthspecialist]  
+- Email: [winfredgithimbo@gmail.com]  
